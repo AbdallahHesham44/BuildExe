@@ -28,7 +28,7 @@ jobs:
       - name: Build EXE
         run: |
           pyinstaller --clean --onefile --windowed `
-            --name Excel_Header_Converter/app.py
+            --name Excel_Header_Converter Excel_Header_Converter/app.py
 
       - name: Upload EXE Artifact
         uses: actions/upload-artifact@v4
